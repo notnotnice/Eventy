@@ -1,0 +1,2 @@
+# Eventy
+Smart Event Organizer
